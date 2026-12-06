@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "learn",
+  "owner": {
+    "name": "Alexey Simonenko",
+    "email": "alexey@simonenko.dev",
+    "url": "https://simonenko.xyz"
+  },
+  "description": "Скиллы Алексея Симоненко для изучения новых тем",
+  "version": "0.1.0",
+  "plugins": [
+    {
+      "name": "learn",
+      "displayName": "Разберёмся",
+      "description": "Разбираемся вместе так, чтобы потом справляться без ИИ",
+      "version": "0.1.4",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

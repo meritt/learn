@@ -1,0 +1,14 @@
+{
+  "name": "learn",
+  "displayName": "Разберёмся",
+  "version": "0.1.4",
+  "description": "Разбираемся вместе так, чтобы потом справляться без ИИ",
+  "author": {
+    "name": "Alexey Simonenko",
+    "email": "alexey@simonenko.dev",
+    "url": "https://simonenko.xyz"
+  },
+  "repository": "https://github.com/meritt/learn",
+  "license": "MIT",
+  "icon": "./assets/logo.png"
+}
