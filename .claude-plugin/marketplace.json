@@ -7,7 +7,7 @@
     "url": "https://simonenko.xyz"
   },
   "description": "Скиллы Алексея Симоненко для изучения новых тем",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "plugins": [
     {
       "name": "learn",
