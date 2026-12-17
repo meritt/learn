@@ -13,7 +13,7 @@
       "name": "learn",
       "displayName": "Разберёмся",
       "description": "Разбираемся вместе так, чтобы потом справляться без ИИ",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "source": "./",
       "category": "productivity"
     }
